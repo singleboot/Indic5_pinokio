@@ -1,0 +1,6 @@
+{
+  "version": "7.0",
+  "title": "Indic-TTS",
+  "description": "Text-to-Speech for 16 Indian languages: Assamese, Bengali, Bodo, English (Indian accent), Hinglish, Gujarati, Hindi, Kannada, Malayalam, Manipuri, Marathi, Odia, Punjabi, Rajasthani, Tamil, and Telugu. SOTA models based on FastPitch and HiFi-GAN V1.",
+  "icon": "icon.png"
+}

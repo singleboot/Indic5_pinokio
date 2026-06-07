@@ -1,0 +1,50 @@
+# Pinokio Generated Files
+.pinokio/
+cache/
+
+# Cloned App Repository
+app/
+
+# Virtual Environment
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Generated Output
+output/
+*.wav
+*.mp3
+*.flac
+
+# Gradio Cache
+.gradio/
+
+# Model Cache
+*.pth
+*.pt
+checkpoints/
+models/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
